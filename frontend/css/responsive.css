@@ -1,0 +1,193 @@
+@media(max-width:900px) {
+    .hero {
+        min-height: 900px;
+        padding-top: 145px
+    }
+
+    .hero-art {
+        height: 390px
+    }
+
+    .section-grid {
+        grid-template-columns: 1fr
+    }
+
+    .statement {
+        gap: 2.5rem
+    }
+
+    .service-list {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .service-card:nth-child(3) {
+        border-left: 1px solid #cbd3d1
+    }
+
+    .process {
+        gap: 3rem
+    }
+
+    .project-visual {
+        height: 330px
+    }
+
+    .contact {
+        gap: 4rem;
+        padding-inline: clamp(1.4rem, 9vw, 7rem)
+    }
+}
+
+@media(max-width:650px) {
+    h1 {
+        font-size: 3.25rem
+    }
+
+    .site-header {
+        height: 70px;
+        padding: 0 1.4rem
+    }
+
+    .main-nav {
+        background: #0b1a28;
+        display: none;
+        flex-direction: column;
+        gap: 1.2rem;
+        left: 0;
+        padding: 1.5rem;
+        position: absolute;
+        top: 70px;
+        width: 100%
+    }
+
+    .main-nav.is-open {
+        display: flex
+    }
+
+    .nav-cta {
+        display: none
+    }
+
+    .menu-toggle {
+        background: transparent;
+        border: 0;
+        display: block;
+        height: 28px;
+        padding: 4px;
+        width: 34px
+    }
+
+    .menu-toggle span {
+        background: #fff;
+        display: block;
+        height: 1px;
+        margin: 5px 0;
+        width: 23px
+    }
+
+    .hero {
+        min-height: 820px;
+        padding: 125px 1.4rem 65px
+    }
+
+    .hero-description {
+        font-size: .94rem
+    }
+
+    .hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 1.3rem
+    }
+
+    .trust-row {
+        margin-top: 2.5rem
+    }
+
+    .hero-art {
+        height: 290px;
+        margin-top: 1rem
+    }
+
+    .orb-one {
+        height: 195px;
+        right: 18%;
+        width: 195px
+    }
+
+    .grid-sphere {
+        height: 270px;
+        width: 270px
+    }
+
+    .card-code {
+        bottom: 0
+    }
+
+    .card-graph {
+        right: 0;
+        transform: scale(.84);
+        transform-origin: top right
+    }
+
+    .scroll-cue {
+        display: none
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 1.3rem;
+        margin-bottom: 2.4rem
+    }
+
+    .service-list {
+        grid-template-columns: 1fr
+    }
+
+    .service-card,
+    .service-card:nth-child(3) {
+        border-left: 1px solid #cbd3d1;
+        min-height: 280px
+    }
+
+    .service-icon {
+        margin: 1.8rem 0 1rem
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr
+    }
+
+    .project-visual {
+        height: 300px
+    }
+
+    .contact {
+        grid-template-columns: 1fr
+    }
+
+    .site-footer {
+        grid-template-columns: 1fr;
+        padding: 2.5rem 1.4rem
+    }
+
+    .copyright {
+        text-align: left
+    }
+
+    .footer-links {
+        max-width: 250px
+    }
+
+    .section-heading .text-link {
+        margin-bottom: .5rem
+    }
+
+    .statement,
+    .services,
+    .process,
+    .projects {
+        padding-inline: 1.4rem
+    }
+}
