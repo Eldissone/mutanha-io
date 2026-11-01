@@ -91,9 +91,11 @@ em {
 }
 
 .site-header.is-scrolled {
-    background: rgba(7, 19, 30, .94);
-    box-shadow: 0 6px 25px rgba(0, 0, 0, .16);
-    position: fixed
+    background: rgba(244, 246, 243, .96);
+    box-shadow: 0 8px 26px rgba(7, 19, 30, .12);
+    color: var(--ink);
+    position: fixed;
+    backdrop-filter: blur(14px)
 }
 
 .brand {
@@ -120,6 +122,14 @@ em {
 
 .main-nav a:hover {
     color: #fff
+}
+
+.site-header.is-scrolled .main-nav a {
+    color: #53636b
+}
+
+.site-header.is-scrolled .main-nav a:hover {
+    color: var(--ink)
 }
 
 .menu-toggle {
