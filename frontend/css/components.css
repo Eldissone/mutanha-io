@@ -15,7 +15,7 @@
 }
 
 .statement-content {
-    max-width: 700px
+    min-width: 700px
 }
 
 .statement h2 {
@@ -46,7 +46,12 @@
 
 .section-heading h2 {
     margin: 0;
-    max-width: 720px
+    min-width: 720px;
+}
+
+.ideia em {
+    color: var(--lime);
+    background-color: #061019;
 }
 
 .section-heading>p {
@@ -129,7 +134,7 @@
 }
 
 .process-intro {
-    max-width: 530px
+    min-width: 530px
 }
 
 .process h2 {
@@ -162,20 +167,20 @@
 
 .steps li>span {
     color: var(--lime);
-    font-size: .65rem;
-    font-weight: 800;
+    font-size: 1.5rem;
+    font-weight: 200;
     margin-top: .35rem
 }
 
 .steps h3 {
-    font-size: 1.05rem;
+    font-size: 1.5rem;
     letter-spacing: -.03em;
     margin: 0 0 .35rem
 }
 
 .steps p {
     color: #9dabb0;
-    font-size: .78rem;
+    font-size: .98rem;
     margin: 0
 }
 
@@ -321,7 +326,7 @@
     display: grid;
     gap: 10%;
     grid-template-columns: 1fr 1fr;
-    padding: clamp(5rem, 10vw, 9rem) clamp(1.4rem, 15vw, 16rem)
+    padding: clamp(4rem, 8vw, 7rem) clamp(1.4rem, 12vw, 15rem)
 }
 
 .contact h2 {
@@ -334,7 +339,7 @@
 
 .contact-intro>p:last-of-type {
     color: #a5b2b9;
-    max-width: 360px
+    max-width: 560px
 }
 
 .contact-email {
@@ -358,7 +363,7 @@
 
 .contact-form label {
     color: #c8d3d6;
-    font-size: .68rem;
+    font-size: .88rem;
     font-weight: 800;
     letter-spacing: .05em;
     text-transform: uppercase
@@ -373,7 +378,7 @@
     border-radius: 0;
     color: #fff;
     display: block;
-    font-size: .86rem;
+    font-size: .96rem;
     letter-spacing: normal;
     margin-top: .45rem;
     outline: 0;
@@ -403,7 +408,7 @@
 
 .form-feedback {
     color: var(--lime);
-    font-size: .78rem;
+    font-size: .88rem;
     margin: 0
 }
 
@@ -421,7 +426,7 @@
 }
 
 .site-footer p {
-    font-size: .7rem;
+    font-size: .9rem;
     line-height: 1.7;
     margin: 0
 }
@@ -433,7 +438,7 @@
 }
 
 .footer-links a {
-    font-size: .7rem;
+    font-size: .9rem;
     font-weight: 700
 }
 
